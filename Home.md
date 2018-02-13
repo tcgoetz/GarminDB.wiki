@@ -2,6 +2,8 @@ Welcome to the GarminDB wiki!
 
 # Future Plans
 
+(~~Completed~~)
+
 * Import data from activities files such as date, distance, speed, calories, etc.
   1. ~~First activity FIT file parsed.~~
   2. ~~Needed data parsed from session FIT message and saved to DB.~~
