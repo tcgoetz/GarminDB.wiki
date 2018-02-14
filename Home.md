@@ -9,5 +9,5 @@ Welcome to the GarminDB wiki!
   2. ~~Needed data parsed from session FIT message and saved to DB.~~
   3. Expand the number of supported files.
 * Scraper can download activity files from Garmin Connect based on a starting date.
-* Calculate sleep data (sleep states, bedtime, wake time, ...).
+* Calculate sleep data (~~sleep states~~, bedtime, wake time, ...).
 * Calculate resting heart rate.
