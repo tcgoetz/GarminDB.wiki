@@ -1,6 +1,6 @@
 The scripts are automated with Make. The directories where the data files are stored is setup for my use and not generalized. You may need to reconfigure the file and directory paths in the makefile variables.
 
-* Run `git clone git@github.com:tcgoetz/GarminDB.git` to check out the base repo.
+* Git clone GarminDB repo. Get the command from the green button on the project home page.
 * Run `make setup` get the scripts ready to process data.
 * Run `make GC_DATE=<date to start scraping monitoring data from> GC_DAYS={number of days of monitoring data to download} GC_USER={username} GC_PASSWORD={password} scrape_monitoring` followed by `make import_monitoring` to start exporting your daily monitoring data. You need to run this at least once to get some data into your DB. The import command in the next line can't calculate the dates to import until there s data in the DB.
 * Keep your Garmin daily monitoring data up to date by running `make GC_USER={username} GC_PASSWORD={password} import_monitoring` which will download monitoring fit files from the day after the last day in the DB and import them.
