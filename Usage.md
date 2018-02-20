@@ -10,4 +10,5 @@ The scripts are automated with Make. The directories where the data files are st
 * Import your FitBit daily CSV files by downloading them and running `make import_fitbit_file`. I wrote this to get my historical FitBit data into the DB, I do not currently use FitBit and do not plan to do any more work in this area.
 * Import your Microsoft Health daily CSV files by downloading them and running `make import_mshealth_file`.
 I wrote this to get my historical MS Health data into the DB, I do not currently use MS Health or a MS Band and do not plan to do any more work in this area.
-* Run `make backup` to backup your DBs. 
+* Rebuild the DB by running: `make GC_USER={username} GC_PASSWORD={password} rebuild_dbs`.
+* Run `make backup` to backup your DBs.
