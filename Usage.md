@@ -1,4 +1,4 @@
-The scripts are automated with Make. The directories where the data files are stored is setup for my use and not generalized. You may need to reconfigure the file and directory paths in the makefile variables.
+The scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the makefile variables.
 
 * Git clone GarminDB repo. Get the command from the green button on the project home page.
 * Run `make setup` get the scripts ready to process data.
