@@ -1,2 +1,2 @@
 
-![Screen shot of browsing the DB](../../master/Screenshots/ScreenShot_browsing_sm.jpg?raw=true)
+![[Screen shot of browsing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_browsing_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_browsing.jpg)
