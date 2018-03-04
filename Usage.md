@@ -12,3 +12,6 @@ The scripts are automated with [Make](https://www.gnu.org/software/make/manual/m
 I wrote this to get my historical MS Health data into the DB, I do not currently use MS Health or a MS Band and do not plan to do any more work in this area.
 * Rebuild the DB by running: `make GC_USER={username} GC_PASSWORD={password} rebuild_dbs`.
 * Run `make backup` to backup your DBs.
+
+Notes:
+* On OSX, the Garmin connect username and password will be loaded from the keychain if possible. If you have signed in to Garmin Connect in Safari and you answered 'yes' when asked about saving your username and password, then they are saved in the keychain. If you are using the iCloud keychain, then they are not available to thse script and you need to make a copy of the saved credentials in the login keycahin. You can do this with [Keychain Access.app](https://www.macworld.com/article/2862956/how-to-better-manage-passwords-with-keychain-access.html). Search for the Garmin Connect entry in the iCloud keychain and make a copy of it into the Login keychain.
