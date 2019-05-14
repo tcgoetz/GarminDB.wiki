@@ -1,6 +1,10 @@
-The scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the makefile variables.
+The scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the Makefile variables.
 
+* You need `git` on your machine first. If you don't have `git`, [install](https://www.atlassian.com/git/tutorials/install-git) it.
 * Git clone GarminDB repo. Get the command from the green button on the project home page.
+* Next you will need `make`. If you don't have it installed:
+  * On MacOS, [install](https://stackoverflow.com/questions/11494522/installing-make-on-mac) it.
+  * On Ubuntu, install `make`: `apt-get install make`.
 * Run `make setup` get the scripts ready to process data.
 * Run `make GC_DATE=<date to start scraping monitoring data from> GC_DAYS={number of days of monitoring data to download} GC_USER={username} GC_PASSWORD={password} create_dbs` to start exporting your daily monitoring data. You need to run this at least once to get some data into your DB. The import command in the next line can't calculate the dates to import until there s data in the DB.
 * Keep all of your local data up to date by running only one command: `make GC_USER={username} GC_PASSWORD={password}`.
