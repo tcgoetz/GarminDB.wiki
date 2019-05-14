@@ -1,6 +1,6 @@
 The scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the Makefile variables.
 
-* You need `git` on your machine first. If you don't have `git`, [install](https://www.atlassian.com/git/tutorials/install-git) it.
+* You need `git` on your machine first. If you don't have `git`, [install](https://help.github.com/en/articles/set-up-git#setting-up-git) it.
 * Git clone GarminDB repo. Get the command from the green button on the project home page.
 * Next you will need `make`. If you don't have it installed:
   * On MacOS, [install](https://stackoverflow.com/questions/11494522/installing-make-on-mac) it.
