@@ -1,4 +1,4 @@
-The scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the Makefile variables.
+The scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the variables found in `defines.mk`.
 
 * You need `git` on your machine first. If you don't have `git`, [install](https://help.github.com/en/articles/set-up-git#setting-up-git) it.
 * Git clone GarminDB repo. Get the command from the green button on the project home page.
