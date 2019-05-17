@@ -8,8 +8,10 @@ Output of `make`.
 
 [![Screen shot of analyzing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_running_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_running.jpg)
 
-
 Output of `make garmin_summary`.
 
 [![Screen shot of analyzing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_analyze_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_analyze.jpg)
 
+Listing of the database files.
+
+![Listing of the database files](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_db_listing.jpg)
