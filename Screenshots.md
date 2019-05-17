@@ -4,7 +4,12 @@ Browsing the DBs with [SQLite Studio](http://sqlitestudio.pl).
 
 [![Screen shot of browsing records for an activity](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_activity_records_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_activity_records.jpg)
 
-Output of ``make garmin_summary``.
+Output of `make`.
+
+[![Screen shot of analyzing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_running_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_running.jpg)
+
+
+Output of `make garmin_summary`.
 
 [![Screen shot of analyzing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_analyze_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_analyze.jpg)
 
