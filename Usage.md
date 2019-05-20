@@ -8,8 +8,8 @@ The scripts are automated with [Make](https://www.gnu.org/software/make/manual/m
 * Run `make setup` get the scripts ready to process data.
 * Run `make create_dbs` to start exporting your daily monitoring data. You need to run this at least once to get some data into your DB. The import command in the next line can't calculate the dates to import until there s data in the DB.
 * Keep all of your local data up to date by running only one command: `make`.
-* Import your FitBit daily CSV files by downloading them and running `make import_fitbit`. I wrote this to get my historical FitBit data into the DB, I do not currently use FitBit and do not plan to do any more work in this area.
-* Import your Microsoft Health daily CSV files by downloading them and running `make import_mshealth_file`.
+* Import your FitBit daily CSV files by downloading them and running `make fitbit`. I wrote this to get my historical FitBit data into the DB, I do not currently use FitBit and do not plan to do any more work in this area.
+* Import your Microsoft Health daily CSV files by downloading them and running `make mshealth`.
 I wrote this to get my historical MS Health data into the DB, I do not currently use MS Health or a MS Band and do not plan to do any more work in this area.
 * Rebuild the DB from downloaded files by running: `make rebuild_dbs`.
 * Run `make backup` to backup your DBs.
