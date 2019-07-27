@@ -1,4 +1,4 @@
-The scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the variables found in `defines.mk`.
+The source scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the variables found in `defines.mk`.
 
 * You need `git` on your machine first. If you don't have `git`, [install](https://help.github.com/en/articles/set-up-git#setting-up-git) it.
 * Git clone GarminDB repo. Get the command from the green button on the project home page.
@@ -12,6 +12,7 @@ The scripts are automated with [Make](https://www.gnu.org/software/make/manual/m
 * Import your Microsoft Health daily CSV files by downloading them and running `make mshealth`.
 I wrote this to get my historical MS Health data into the DB, I do not currently use MS Health or a MS Band and do not plan to do any more work in this area.
 * Rebuild the DB from downloaded files by running: `make rebuild_dbs`.
+* Run `make graphs` to generate some default graphs.
 * Run `make backup` to backup your DBs.
 
 # Notes:
