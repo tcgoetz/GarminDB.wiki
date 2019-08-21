@@ -17,3 +17,11 @@ Output of `make garmin_summary`.
 Listing of the database files.
 
 ![Listing of the database files](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_db_listing.jpg)
+
+Compare activities from the same course.
+
+![Compare activities from the same course](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_checkup_course.jpg)
+
+Check recent progress on goals.
+
+![Check recent progress on goals](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_checkup_goals.jpg)
