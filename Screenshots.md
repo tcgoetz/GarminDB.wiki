@@ -12,6 +12,10 @@ A graph of the number of steps per week and of of the weekly step goal.
 
 [![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_graph_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_graph.jpg)
 
+A graph of intensity minutes per week and of of the weekly intensity minute goal.
+
+[![Screen shot of a graph of intensity minutes](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_intensity_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_intensity_graph.jpg)
+
 Running `make` to keep the database up-to-date.
 
 [![Screen shot of analyzing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_running_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_running.jpg)
