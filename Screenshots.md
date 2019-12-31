@@ -1,6 +1,10 @@
-Browsing the databse with [SQLite Studio](http://sqlitestudio.pl).
+Browsing the database with [SQLite Studio](http://sqlitestudio.pl).
+
+A table of elliptical activities.
 
 [![Screen shot of browsing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_browsing_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_browsing.jpg)
+
+A table of activity records. There is one record per data point per activity.
 
 [![Screen shot of browsing records for an activity](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_activity_records_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_activity_records.jpg)
 
