@@ -1,3 +1,15 @@
+A graph of resting heart rate and inactive heart rate per week.
+
+[![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_hr_graph_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_hr_graph.jpg)
+
+A graph of the number of steps per week and of of the weekly step goal.
+
+[![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_graph_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_graph.jpg)
+
+A graph of intensity minutes per week and of of the weekly intensity minute goal.
+
+[![Screen shot of a graph of intensity minutes](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_intensity_graph_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_intensity_graph.jpg)
+
 Browsing the database with [SQLite Studio](http://sqlitestudio.pl).
 
 A table of elliptical activities.
@@ -7,14 +19,6 @@ A table of elliptical activities.
 A table of activity records. There is one record per data point per activity.
 
 [![Screen shot of browsing records for an activity](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_activity_records_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_activity_records.jpg)
-
-A graph of the number of steps per week and of of the weekly step goal.
-
-[![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_graph_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_graph.jpg)
-
-A graph of intensity minutes per week and of of the weekly intensity minute goal.
-
-[![Screen shot of a graph of intensity minutes](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_intensity_graph_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_intensity_graph.jpg)
 
 Running `make` to keep the database up-to-date.
 
