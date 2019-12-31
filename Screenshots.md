@@ -1,4 +1,4 @@
-Browsing the DBs with [SQLite Studio](http://sqlitestudio.pl).
+Browsing the databse with [SQLite Studio](http://sqlitestudio.pl).
 
 [![Screen shot of browsing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_browsing_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_browsing.jpg)
 
@@ -6,7 +6,7 @@ Browsing the DBs with [SQLite Studio](http://sqlitestudio.pl).
 
 [![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_graph_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_steps_graph.jpg)
 
-Output of `make`.
+Running `make` to keep the database up-to-date.
 
 [![Screen shot of analyzing the DB](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_running_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_running.jpg)
 
@@ -18,10 +18,10 @@ Listing of the database files.
 
 ![Listing of the database files](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/ScreenShot_db_listing.jpg)
 
-Compare activities from the same course.
+Comparing activities from the same course.
 
 ![Compare activities from the same course](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_checkup_course.jpg)
 
-Check recent progress on goals.
+Checking recent progress on goals.
 
 ![Check recent progress on goals](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_checkup_goals.jpg)
