@@ -1,8 +1,8 @@
 
  OS  version
 
-| username | OS | Python Version |
-|---|---|---|
-| tcgoetz | MacOS 10.15.2 | 3.7.5 |
-|   |   |   |
-|   |   |   |
+| Username | OS | GarminDb Versions | Binary or Source | Python Version |
+|---|---|---|---|---|
+| tcgoetz | MacOS 10.15.2 | All | Both | 3.7.5 |
+|   |   |   | | |
+|   |   |   | | |
