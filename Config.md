@@ -1,8 +1,8 @@
 Here's an example of the GarminDB config file with annotations:
 
-`
+```
 {
-    "credentials": {
+   "credentials": {
         "user"                          : "joe@shmoe.com",
         "password"                      : "yourpassword"
     },
@@ -33,7 +33,7 @@ Here's an example of the GarminDB config file with annotations:
         "ignore_dev_fields"             : false  - If enabled developer fields will be ignored.
     }
 }
-`
+```
 
 * Set the start dates based on the earliest dates you have that type of data for.
 * Disable stat types that you have no data for.
