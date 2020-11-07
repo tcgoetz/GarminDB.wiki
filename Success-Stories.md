@@ -7,4 +7,5 @@
 |   | Fenix 3HR | HRM4 | Linux kalymnos | 1.3.0 pre | source | 3.6.9 |
 | Grimler91 | forerunner 945 |  | Archlinux | 1.7 pre | source | 3.8.3 |
 | Grimler91 | forerunner 945 |  | Android (termux) | 1.7 pre | source | 3.8.3 |
+| laurentperrinet | instinct |  | MacOS 10.13.6 | 1.8 | source | 3.8.5 (homebrew) |
 |   |   |   |   |   | | |
