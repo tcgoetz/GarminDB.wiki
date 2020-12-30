@@ -1,0 +1,2 @@
+This is a directory of other applications and scripts related to GarminDB:
+* [grrrmin_heatmap](https://github.com/j-paulus/grrrmin_heatmap) - a script that generates a heatmap of GPS routes in the GarminDB database.
