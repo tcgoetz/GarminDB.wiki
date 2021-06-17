@@ -1,3 +1,11 @@
+# Using It After Installing with pip
+
+* Get help on all of the options by running `garmindb_cli.py --help` in a terminal.
+* Starting out: download all of your data and create your db by running `garmindb_cli.py --all --download --import --analyze` in a terminal.
+* Incrementally update your db by downloading the latest data and importing it by running `garmindb_cli.py --all --download --import --analyze --latest` in a terminal.
+
+# Using It from the Source Tree
+
 The source scripts are automated with [Make](https://www.gnu.org/software/make/manual/make.html). Run the Make commands in a terminal window. You may need to reconfigure the file and directory paths in the variables found in `defines.mk`.
 
 * You need `git` on your machine first. If you don't have `git`, [install](https://help.github.com/en/articles/set-up-git#setting-up-git) it.
