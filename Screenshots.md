@@ -1,3 +1,7 @@
+One day from the Daily Summaries Jupyter notebook.
+
+[![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_jupyter_daily_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_jupyter_daily.jpg)
+
 A graph of resting heart rate and inactive heart rate per week.
 
 [![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_hr_graph_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_hr_graph.jpg)
