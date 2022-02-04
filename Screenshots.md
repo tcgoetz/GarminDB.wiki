@@ -1,3 +1,7 @@
+Jupyter notebook activity display.
+
+[![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_activity_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_activity.jpg)
+
 One day from the Daily Summaries Jupyter notebook.
 
 [![Screen shot of a graph of steps](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_jupyter_daily_sm.jpg)](https://raw.githubusercontent.com/tcgoetz/GarminDB/master/Screenshots/Screen_Shot_jupyter_daily.jpg)
