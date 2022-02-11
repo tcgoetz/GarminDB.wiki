@@ -2,6 +2,7 @@
 
 (~~Completed~~)
 
+* Jupyter notebook that maps all activities start points on one map
 * ~~Export TCX files for activities based on activity summaries, laps, and records.~~
 * ~~Cache JSON weight data locally so a DB rebuild doesn't require access to Garmin Connect.~~
 * ~~Import data from activities files such as date, distance, speed, calories, etc.~~
