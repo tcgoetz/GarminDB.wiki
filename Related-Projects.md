@@ -2,8 +2,13 @@ Links to user submitted projects that enhance the base GarminDb.
 
 ## Jupyter Notebooks
 
-* Scatter [Plot](https://github.com/tamkaho/GarminDB/blob/master/Jupyter/swim_run_times.ipynb) of Swim and Run Times Over Years
-* Long Term Resting Heart Rate [graphed](https://github.com/tamkaho/GarminDB/blob/master/Jupyter/hr_daily.ipynb) over Avergae Heart Rate and Inactive Heart Rate
+![](https://github.com/tamkaho/GarminDB/blob/master/Screenshots/Screen_Shot_swimming_times.png)
+
+Scatter [Plot](https://github.com/tamkaho/GarminDB/blob/master/Jupyter/swim_run_times.ipynb) of Swim and Run Times Over Years
+
+![](https://github.com/tamkaho/GarminDB/blob/master/Screenshots/Screen_Shot_rhr_from_daily.png)
+
+Long Term Resting Heart Rate [graphed](https://github.com/tamkaho/GarminDB/blob/master/Jupyter/hr_daily.ipynb) over Average Heart Rate and Inactive Heart Rate
 
 ## Scripts
 
