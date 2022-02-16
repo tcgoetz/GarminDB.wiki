@@ -3,6 +3,7 @@
 (~~Completed~~)
 
 * Jupyter notebook that maps all activities start points on one map
+* Locations in summary and laps table in the Activity Jupyter notebook links out to Google Maps. It would be better if it activated a pin in the map that is part of the same notebook.
 * ~~Export TCX files for activities based on activity summaries, laps, and records.~~
 * ~~Cache JSON weight data locally so a DB rebuild doesn't require access to Garmin Connect.~~
 * ~~Import data from activities files such as date, distance, speed, calories, etc.~~
