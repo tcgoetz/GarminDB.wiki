@@ -12,6 +12,10 @@ Scatter [Plot](https://github.com/tamkaho/GarminDB/blob/master/Jupyter/swim_run_
 
 Long Term Resting Heart Rate [graphed](https://github.com/tamkaho/GarminDB/blob/master/Jupyter/hr_daily.ipynb) over Average Heart Rate and Inactive Heart Rate
 
+### A Run Analysis Notebook by @mp3sii
+
+https://github.com/mp3sii/garmin-notebooks/tree/main
+
 ## Scripts
 
 This is a directory of other applications and scripts related to GarminDB:
