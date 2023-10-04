@@ -2,6 +2,8 @@ Links to user submitted projects that enhance the base GarminDb.
 
 ## Jupyter Notebooks
 
+### Two Notebooks from @tamkaho
+
 ![](https://github.com/tamkaho/GarminDB/blob/master/Screenshots/Screen_Shot_swimming_times.png)
 
 Scatter [Plot](https://github.com/tamkaho/GarminDB/blob/master/Jupyter/swim_run_times.ipynb) of Swim and Run Times Over Years
