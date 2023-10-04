@@ -16,6 +16,10 @@ Long Term Resting Heart Rate [graphed](https://github.com/tamkaho/GarminDB/blob/
 
 https://github.com/mp3sii/garmin-notebooks/tree/main
 
+### A Run Analysis Notebook from @ddowding
+
+https://github.com/ddowding/running-analysis
+
 ## Scripts
 
 This is a directory of other applications and scripts related to GarminDB:
