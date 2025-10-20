@@ -25,3 +25,16 @@ I wrote this to get my historical MS Health data into the DB, I do not currently
 
 # Notes:
 * On OSX, the Garmin Connect username and password will be loaded from the keychain if possible. If you have signed in to Garmin Connect in Safari and you answered 'yes' when asked about saving your username and password, then they are saved in the keychain. If you are using [iCloud Keychain](https://support.apple.com/en-us/HT204085), then they are not available to the script and you need to make a copy of the saved credentials in the Login Keycahin. You can do this with [Keychain Access.app](https://www.macworld.com/article/2862956/how-to-better-manage-passwords-with-keychain-access.html). Search for the Garmin Connect entry in the iCloud Keychain and make a copy of it into the Login Keychain.
+
+# Copying Files from a locally Connected Watch
+
+You can import your data from your locally connected watch instead of downloading from Garmin Connect.
+
+Here's a user submitted recipe for Windows:
+
+* Downloaded MTP Drive, to give a Drive letter to my watch (Windows Only)
+* Configured ~/.GarminDb/GarminConnectConfig.json
+*   directories.relative_to_home: false
+*   directories.base_dir: "."
+*   directories.mount_dir: "Y:/"
+* ran garmindb_cli.py --all --copy --import --analyze --latest
