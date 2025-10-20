@@ -34,7 +34,7 @@ Here's a user submitted recipe for Windows:
 
 * Downloaded MTP Drive, to give a Drive letter to my watch (Windows Only)
 * Configured ~/.GarminDb/GarminConnectConfig.json
-*   directories.relative_to_home: false
-*   directories.base_dir: "."
-*   directories.mount_dir: "Y:/"
+  * directories.relative_to_home: false
+  * directories.base_dir: "."
+  * directories.mount_dir: "Y:/"
 * ran garmindb_cli.py --all --copy --import --analyze --latest
