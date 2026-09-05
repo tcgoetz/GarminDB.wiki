@@ -18,4 +18,8 @@ The following message types are unknown (not documented and I haven't figured th
 * 141
 * 233
 
+(seen in metrics files)
+* 281
+* 339
+
 If you have any information about these message types, please pass it on.
