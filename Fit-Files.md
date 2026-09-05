@@ -11,7 +11,6 @@ The following message types are unknown (not documented and I haven't figured th
 * 233
 
 (seen in activity files)
-* 140
 * 141
 * 233
 
