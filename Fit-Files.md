@@ -9,6 +9,10 @@ The following message types are unknown (not documented and I haven't figured th
 * 24
 * 211
 * 233
+* 279
+* 355
+* 408
+* 484
 
 (seen in activity files)
 * 141
